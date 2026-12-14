@@ -37,11 +37,15 @@ I turn plans into delivered results by aligning people, managing timelines and k
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square"/>
 </p>
 <p>
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/TestNG-FF7F00?style=flat-square"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square"/>
@@ -51,9 +55,15 @@ I turn plans into delivered results by aligning people, managing timelines and k
 
 | Project | Description | Stack |
 |---|---|---|
+| [Intelligent Betel Leaf Management App](https://github.com/SThathsara-u/intelligent-betel-leaf-app) | Final-year research project (R62-IT-062): mobile app that uses on-device AI models to detect leaf diseases and pests, grade quality and predict yield offline | Flutter · Dart · ONNX |
+| [Betel AI Research Website](https://github.com/SThathsara-u/betel-ai-research-website) | Public research website and admin portal for the Intelligent Betel Leaf Management System | Node.js · JavaScript |
 | [Blood Bank Management System](https://github.com/SThathsara-u/blood-bank-management-system) | Connects donors, hospitals and admins: eligibility checks, appointments, inventory, hospital requests and emergency alerts by email and SMS | Spring Boot · React · MySQL |
+| [CreativePulse](https://github.com/SThathsara-u/creative-pulse) | Social learning platform with posts, learning plans, achievements, notifications and Google sign-in | React · Spring Boot · MongoDB |
+| [PixelsSuite Test Automation](https://github.com/SThathsara-u/pixels-suite-automation) | End-to-end UI test automation for an online image-resizing tool | Java · Selenium · TestNG |
 | [Kandy Saloon](https://github.com/SThathsara-u/kandySaloon) | Salon platform with online bookings, staff and inventory management, and AI hairstyle suggestions (ITPM team project) | Next.js · TypeScript · Tailwind |
 | [Vehicle Service System](https://github.com/SThathsara-u/vehicle-service-system) | Service centre backend for bookings, service packages, inventory, suppliers and reviews (IWT team project) | Node.js · Express · MongoDB |
+
+**Mobile prototypes:** [Learning Hub](https://github.com/SThathsara-u/learning-hub-android-app) and [Fit](https://github.com/SThathsara-u/fit-android-app) Android apps (Kotlin).
 
 ### Let's connect
 

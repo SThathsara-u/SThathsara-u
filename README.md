@@ -1,7 +1,6 @@
 # Saveen Thathsara
 
-IT Project Coordination | Software Quality Assurance | Full-Stack Development
-Colombo, Sri Lanka
+IT Project Coordination | Software Quality Assurance | Full-Stack Development | Colombo, Sri Lanka
 
 I am a BSc (Hons) Information Technology undergraduate at the Sri Lanka Institute of Information Technology (SLIIT), currently working as a Software Quality Assurance Intern in the IS Division of Sri Lanka Ports Authority. My work there covers testing enterprise systems, writing QA reports and preparing user documentation for rollout.
 

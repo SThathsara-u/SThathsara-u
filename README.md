@@ -1,35 +1,60 @@
-# Saveen Thathsara
+<h1 align="center">Hi, I'm Saveen Thathsara</h1>
 
-IT Project Coordination | Software Quality Assurance | Full-Stack Development | Colombo, Sri Lanka
+<p align="center">
+  <b>IT Project Coordination · Software QA · Full-Stack Development</b><br/>
+  BSc (Hons) IT undergraduate at SLIIT · Software QA at Sri Lanka Ports Authority · Founder of Zenori Creative
+</p>
 
-I am a BSc (Hons) Information Technology undergraduate at the Sri Lanka Institute of Information Technology (SLIIT), currently working as a Software Quality Assurance Intern in the IS Division of Sri Lanka Ports Authority. My work there covers testing enterprise systems, writing QA reports and preparing user documentation for rollout.
+<p align="center">
+  <a href="https://sthathsara-u.github.io"><img src="https://img.shields.io/badge/Portfolio-sthathsara--u.github.io-0EA5E9?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/saveen-thathsara-715a5b21a"><img src="https://img.shields.io/badge/LinkedIn-Saveen_Thathsara-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+</p>
 
-Before this, I was Deputy Project Manager for the Northern Investment Summit 2026, a national event organised by The Management Club of Sri Lanka. I am also the founder of Zenori Creative, a creative and digital marketing agency.
+---
 
-## Areas of work
+### About me
 
-- Software testing: manual testing, Selenium automation, test reporting
-- IT project coordination: planning, stakeholder communication, delivery
-- Web development: full-stack applications with Java, JavaScript and PHP
+I turn plans into delivered results by aligning people, managing timelines and keeping projects moving from start to finish.
 
-## Technical skills
+- Working in **software quality assurance** in the IS Division at **Sri Lanka Ports Authority**: manual testing, Selenium automation, QA reports and user guides for enterprise systems
+- Served as **Deputy Project Manager** for the **Northern Investment Summit 2026** (500+ participants, 79 speakers)
+- Founded **Zenori Creative**, where I manage client projects across branding, digital marketing, web development and content
+- **District Vice President**, Leo District 306 D5 (2026/27)
+- Studying **BSc (Hons) in Information Technology** at **SLIIT**
 
-| Area | Tools |
-|---|---|
-| Languages | Java, JavaScript, TypeScript, PHP |
-| Frameworks | Spring Boot, React, Next.js, Node.js, Express |
-| Databases | MySQL, MongoDB |
-| Testing and tools | Selenium, Postman, Git, GitHub |
+### Tech & Tools
 
-## Selected projects
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square"/>
+</p>
 
-| Project | Description | Technologies |
+### Featured Projects
+
+| Project | Description | Stack |
 |---|---|---|
-| [Blood Bank Management System](https://github.com/SThathsara-u/blood-bank-management-system) | Web platform for donors, hospitals and blood bank administrators, covering donor eligibility, inventory, blood requests and emergency notifications | Spring Boot, React, MySQL |
-| [Kandy Saloon](https://github.com/SThathsara-u/kandySaloon) | Salon management system with online booking, staff and inventory management (SLIIT group project) | Next.js, TypeScript |
-| [Vehicle Service System](https://github.com/SThathsara-u/vehicle-service-system) | Backend API for a vehicle service centre (SLIIT group project) | Node.js, Express, MongoDB |
+| [Blood Bank Management System](https://github.com/SThathsara-u/blood-bank-management-system) | Connects donors, hospitals and admins: eligibility checks, appointments, inventory, hospital requests and emergency alerts by email and SMS | Spring Boot · React · MySQL |
+| [Kandy Saloon](https://github.com/SThathsara-u/kandySaloon) | Salon platform with online bookings, staff and inventory management, and AI hairstyle suggestions (ITPM team project) | Next.js · TypeScript · Tailwind |
+| [Vehicle Service System](https://github.com/SThathsara-u/vehicle-service-system) | Service centre backend for bookings, service packages, inventory, suppliers and reviews (IWT team project) | Node.js · Express · MongoDB |
 
-## Contact
+### Let's connect
 
-- Portfolio: [sthathsara-u.github.io](https://sthathsara-u.github.io)
-- LinkedIn: [Saveen Thathsara](https://www.linkedin.com/in/saveen-thathsara-715a5b21a)
+Reach me on **[LinkedIn](https://www.linkedin.com/in/saveen-thathsara-715a5b21a)**, or see more on my **[portfolio](https://sthathsara-u.github.io)**.
